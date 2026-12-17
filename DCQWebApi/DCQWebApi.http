@@ -1,0 +1,11 @@
+@DCQWebApi_HostAddress = http://localhost:5151
+
+GET {{DCQWebApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{DCQWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
