@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DCQWebApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be5ab2c377fdd78cf104a7e2ec6620c7013f9707")]
 [assembly: System.Reflection.AssemblyProductAttribute("DCQWebApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DCQWebApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
